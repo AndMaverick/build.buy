@@ -154,4 +154,25 @@ MIT licensed. Built by [AndMaverick LLC](https://www.andmaverick.com).
 
 **Related repositories:** [roi.lens](https://github.com/AndMaverick/roi.lens) puts ranges and risks around any business case. [token.econ](https://github.com/AndMaverick/token.econ) models what usage pricing does to margin as volume grows.
 
+<!-- connected-work:start -->
+## Connected work
+
+Part of **Money** in the AndMaverick body of work. Where AI spend goes, whether it pays back, and which model earns its cost.
+
+**Read:**
+
+- [The Meter Is Running. Nobody Built the Architecture to Stop It.](https://blog.andmaverick.com/the-meter-is-running-nobody-built-the-architecture-to-stop-it)
+- [The Job Nobody Has Yet](https://blog.andmaverick.com/the-job-nobody-has-yet)
+
+**Next to this:**
+
+- [roi.lens](https://github.com/AndMaverick/roi.lens). roi.lens sizes the return. build.buy tests the five-year choice against your cost of capital.
+- [vendor.score](https://github.com/AndMaverick/vendor.score). build.buy asks whether to buy. vendor.score asks which vendor survives a change of priorities.
+- [ai-decision-workbench](https://github.com/AndMaverick/ai-decision-workbench). The workbench frames build, buy, redesign or stop. build.buy runs the five-year numbers.
+
+**The problem area behind it:** capital allocation. Built independently, with no employer or client material.
+
+[The whole map](https://github.com/AndMaverick/AndMaverick#how-it-connects)
+<!-- connected-work:end -->
+
 **If this is your problem.** If your AI spend is outrunning your results, that is an architecture problem, and it is solvable. I am happy to look at it with you. [Begin a conversation](https://calendly.com/andmaverick?utm_source=github&utm_medium=repo&utm_campaign=build.buy).
